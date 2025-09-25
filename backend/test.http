@@ -1,0 +1,25 @@
+### Backend API Test File
+### Make sure the backend server is running on port 3001 before testing
+
+### Test Root Endpoint
+GET http://localhost:3001/
+Content-Type: application/json
+
+###
+
+### Test Health Check Endpoint
+GET http://localhost:3001/api/health
+Content-Type: application/json
+
+###
+
+### Test with different port (if PORT environment variable is set)
+# GET http://localhost:8080/
+# Content-Type: application/json
+
+###
+
+# GET http://localhost:8080/api/health
+# Content-Type: application/json
+
+###
